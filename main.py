@@ -1,9 +1,13 @@
 # Generate a random number between 1 and 6
-secret_number = randint(1, 6)
+itsnumber = randint(1, 6)
 # Ask the user for their guess
-user_guess = game.ask_for_number("Pick a number from 1 to 6", 1)
+guess = game.ask_for_number("Pick a number from 1 to 6", 1)
 # Check if the guess matches the secret number
-if user_guess == secret_number:
+if guess == itsnumber:
     game.splash("You got it right!")
 else:
-    game.splash("You f%$king monkey!!! The correct number was: " + ("" + str(secret_number)))
+    if guess < 1:
+        game.splash("Ha! very funny...Try again")
+    else:
+        # Tell them they are wrong and reveal the correct number
+        game.splash("WRONG!!The correct number was: " + ("" + str(itsnumber)))
