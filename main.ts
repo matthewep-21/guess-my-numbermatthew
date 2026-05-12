@@ -10,6 +10,6 @@ if (guess == itsnumber) {
         game.splash("Ha! very funny...Try again")
     } else {
         // Tell them they are wrong and reveal the correct number
-        game.splash("WRONg!!The correct number was: " + ("" + itsnumber))
+        game.splash("WRONG!!The correct number was: " + ("" + itsnumber))
     }
 }
